@@ -132,6 +132,16 @@ public class APINodeList<T extends APINode> extends ArrayList<T> implements APIR
       return parser.parse(rawValue).getAsJsonObject();
     }
 
+    /** Returns this page's summary, or null when the API did not include one. */
+    public JsonObject getSummary() {
+      com.google.gson.JsonElement response = JsonParser.parseString(rawValue);
+      if (!response.isJsonObject()) {
+        return null;
+      }
+      com.google.gson.JsonElement summary = response.getAsJsonObject().get("summary");
+      return summary != null && summary.isJsonObject() ? summary.getAsJsonObject() : null;
+    }
+
     @Override
     public T head() {
       return this.size() > 0 ? this.get(0) : null;
