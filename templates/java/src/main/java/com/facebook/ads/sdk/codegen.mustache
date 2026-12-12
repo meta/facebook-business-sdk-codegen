@@ -54,6 +54,9 @@ public class {{name:pascal_case}} extends APINode {
   {{^cls_is_Campaign}}
   @SerializedName("{{api_name}}")
   {{/cls_is_Campaign}}
+  {{#java:preserve_numbers}}
+  @com.google.gson.annotations.JsonAdapter(com.facebook.ads.sdk.customtype.PreciseObjectAdapter.class)
+  {{/java:preserve_numbers}}
   private {{{type:java}}}{{^type:java}}JsonElement{{/type:java}} m{{name:pascal_case}} = null;
   {{/is_creation_field}}
   {{/fields}}
