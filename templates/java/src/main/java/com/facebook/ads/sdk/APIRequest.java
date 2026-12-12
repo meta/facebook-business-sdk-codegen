@@ -385,6 +385,17 @@ public class APIRequest<T extends APINode> {
     return this;
   }
 
+  public APIRequest addToBatch(BatchRequest batch, String name, String dependsOn) {
+    batch.addRequest(name, dependsOn, this);
+    return this;
+  }
+
+  public APIRequest addToBatch(BatchRequest batch, String name,
+      boolean omitResponseOnSuccess, String dependsOn) {
+    batch.addRequest(name, omitResponseOnSuccess, dependsOn, this);
+    return this;
+  }
+
   BatchRequest.BatchModeRequestInfo getBatchModeRequestInfo() throws IOException {
     BatchRequest.BatchModeRequestInfo info = new BatchRequest.BatchModeRequestInfo();
     Map<String, Object> allParams = new HashMap<String, Object>(params);

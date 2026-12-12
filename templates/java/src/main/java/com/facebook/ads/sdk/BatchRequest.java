@@ -74,6 +74,22 @@ public class BatchRequest {
     return this;
   }
 
+  /** Adds a request that runs after the named batch request succeeds. */
+  public BatchRequest addRequest(String name, String dependsOn, APIRequest request) {
+    return addRequest(name, false, dependsOn, request);
+  }
+
+  public BatchRequest addRequest(String name, boolean omitResponseOnSuccess,
+      String dependsOn, APIRequest request) {
+    if (request == null) {
+      throw new IllegalArgumentException("Cannot add null into batch request!");
+    }
+    Pair entry = new Pair(name, omitResponseOnSuccess, request);
+    entry.dependsOn = dependsOn;
+    this.requests.add(entry);
+    return this;
+  }
+
   public List<APIResponse> execute() throws APIException {
     return this.execute(false);
   }
@@ -144,6 +160,9 @@ public class BatchRequest {
       batchElement.addProperty("method", info.method);
       batchElement.addProperty("relative_url", info.relativeUrl);
       batchElement.addProperty("name", requestEntry.name);
+      if (requestEntry.dependsOn != null) {
+        batchElement.addProperty("depends_on", requestEntry.dependsOn);
+      }
       batchElement.addProperty("omit_response_on_success", requestEntry.omitResponseOnSuccess);
 
       if (info.body != null) {
@@ -182,6 +201,7 @@ public class BatchRequest {
   private static class Pair {
     String name;
     boolean omitResponseOnSuccess;
+    String dependsOn;
     APIRequest request;
     Pair(String name, APIRequest request) {
       this.name = name;

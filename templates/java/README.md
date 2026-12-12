@@ -211,6 +211,12 @@ campaign.fetch();
 
 ### Batch Mode
 
+Use `request.addToBatch(batch, "child", "parent")` to set a batch entry's
+`depends_on` field. The child runs after the named parent request succeeds.
+To omit the child's successful response, use
+`request.addToBatch(batch, "child", true, "parent")`.
+Existing overloads continue to create entries without an explicit dependency.
+
 Every execute() is an HTTP request, which takes a network round trip. Facebook API does support <a href="https://developers.facebook.com/docs/graph-api/making-multiple-requests" target="_blank">batch mode</a>, which allows you to make multiple API calls in a single HTTP request.
 
 In this SDK, you can simply replace execute() with addToBatch() to prepare a batch API call. When it's ready, you call batch.execute().
