@@ -284,6 +284,10 @@ public class APIRequest<T extends APINode> {
     if (context.hasAppSecret()) {
       allParams.put("appsecret_proof", context.getAppSecretProof());
     }
+    Object datePreset = allParams.get("date_preset");
+    if (datePreset instanceof Enum) {
+      allParams.put("date_preset", datePreset.toString().toLowerCase(java.util.Locale.ROOT));
+    }
     if (returnFields != null) allParams.put("fields", joinStringList(returnFields));
     return allParams;
   }
@@ -399,6 +403,10 @@ public class APIRequest<T extends APINode> {
   BatchRequest.BatchModeRequestInfo getBatchModeRequestInfo() throws IOException {
     BatchRequest.BatchModeRequestInfo info = new BatchRequest.BatchModeRequestInfo();
     Map<String, Object> allParams = new HashMap<String, Object>(params);
+    Object datePreset = allParams.get("date_preset");
+    if (datePreset instanceof Enum) {
+      allParams.put("date_preset", datePreset.toString().toLowerCase(java.util.Locale.ROOT));
+    }
     if (returnFields != null) allParams.put("fields", joinStringList(returnFields));
     info.method = this.method;
     StringBuilder relativeUrl;
