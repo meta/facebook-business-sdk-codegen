@@ -528,7 +528,17 @@ public class APIRequest<T extends APINode> {
 
             @Override
             public void onResponse(okhttp3.Call call, final okhttp3.Response response) throws IOException {
-                future.set(new ResponseWrapper(response.body().string(), convertToString(response.headers())));
+                try (okhttp3.Response closeableResponse = response) {
+                    String body = closeableResponse.body().string();
+                    String header = convertToString(closeableResponse.headers());
+                    if (closeableResponse.isSuccessful()) {
+                        future.set(new ResponseWrapper(body, header));
+                    } else {
+                        future.setException(new APIException.FailedRequestException(header, body, null));
+                    }
+                } catch (IOException e) {
+                    future.setException(new APIException.FailedRequestException(e));
+                }
             }
       });
       return future;
