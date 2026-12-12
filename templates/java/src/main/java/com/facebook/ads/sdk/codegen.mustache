@@ -277,7 +277,7 @@ public class {{name:pascal_case}} extends APINode {
             }
           }
           return {{name:camel_case}}s;
-        } else if (obj.has("images")) {
+        } else if (obj.has("images"){{#cls_is_ProductItem}} && obj.get("images").isJsonObject(){{/cls_is_ProductItem}}) {
           // Fourth, check if it's a map of image objects
           obj = obj.get("images").getAsJsonObject();
           for (Map.Entry<String, JsonElement> entry : obj.entrySet()) {
