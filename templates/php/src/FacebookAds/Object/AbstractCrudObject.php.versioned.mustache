@@ -37,7 +37,7 @@ class AbstractCrudObject extends AbstractObject {
   /**
   {{#version}}
   {{#has_deprecate_implicit_creation_new}}
-   * @deprecated deprecate constructor with null and parent_id
+   * Passing a parent ID is deprecated; use explicit creation methods instead.
   {{/has_deprecate_implicit_creation_new}}
   {{/version}}
    * @param string $id Optional (do not set for new objects)
