@@ -123,6 +123,11 @@
       "$.fields[?(@.name=='alternate_auto_targeting_option')]": {
         "not_visible": true
       }
+    },
+    "TargetingAutomation": {
+      "$.fields[?(@.name=='individual_setting')]": {
+        "java:preserve_numbers": true
+      }
     }
   },
   "flags": {
