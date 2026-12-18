@@ -1,0 +1,176 @@
+{
+    "fields": [
+        {
+            "name": "address",
+            "type": "string"
+        },
+        {
+            "name": "applinks",
+            "type": "object"
+        },
+        {
+            "name": "capabilities",
+            "type": "list<ProductCatalogDestinationItemGet_capabilities>"
+        },
+        {
+            "name": "capabilities_disabled_by_user",
+            "type": "list<ProductCatalogDestinationItemGet_capabilities_disabled_by_user>"
+        },
+        {
+            "name": "capabilities_rendering_catalog_manager",
+            "type": "list<ProductCatalogDestinationItemGet_capabilities_rendering_catalog_manager>"
+        },
+        {
+            "name": "catalog_item_overrides",
+            "type": "object"
+        },
+        {
+            "name": "channels_to_integrity_status",
+            "type": "object"
+        },
+        {
+            "name": "currency",
+            "type": "string"
+        },
+        {
+            "name": "custom_label_0",
+            "type": "string"
+        },
+        {
+            "name": "custom_label_1",
+            "type": "string"
+        },
+        {
+            "name": "custom_label_2",
+            "type": "string"
+        },
+        {
+            "name": "custom_label_3",
+            "type": "string"
+        },
+        {
+            "name": "custom_label_4",
+            "type": "string"
+        },
+        {
+            "name": "custom_number_0",
+            "type": "int"
+        },
+        {
+            "name": "custom_number_1",
+            "type": "int"
+        },
+        {
+            "name": "custom_number_2",
+            "type": "int"
+        },
+        {
+            "name": "custom_number_3",
+            "type": "int"
+        },
+        {
+            "name": "custom_number_4",
+            "type": "int"
+        },
+        {
+            "name": "default_country",
+            "type": "string"
+        },
+        {
+            "name": "default_language_locale",
+            "type": "string"
+        },
+        {
+            "name": "description",
+            "type": "string"
+        },
+        {
+            "name": "destination_id",
+            "type": "string"
+        },
+        {
+            "name": "enabled_capability_to_review_status",
+            "type": "list<object>"
+        },
+        {
+            "name": "id",
+            "type": "int"
+        },
+        {
+            "name": "image_fetch_status",
+            "type": "ProductCatalogDestinationItemGet_image_fetch_status"
+        },
+        {
+            "name": "images",
+            "type": "list<string>"
+        },
+        {
+            "name": "is_blackholed",
+            "type": "bool"
+        },
+        {
+            "name": "name",
+            "type": "string"
+        },
+        {
+            "name": "override_details",
+            "type": "object"
+        },
+        {
+            "name": "price",
+            "type": "string"
+        },
+        {
+            "name": "price_change",
+            "type": "string"
+        },
+        {
+            "name": "product_feed",
+            "type": "object"
+        },
+        {
+            "name": "sanitized_images",
+            "type": "list<string>"
+        },
+        {
+            "name": "sanitized_previews",
+            "type": "list<string>"
+        },
+        {
+            "name": "tags",
+            "type": "list<string>"
+        },
+        {
+            "name": "target_radius_in_km",
+            "type": "float"
+        },
+        {
+            "name": "types",
+            "type": "list<string>"
+        },
+        {
+            "name": "unit_price",
+            "type": "object"
+        },
+        {
+            "name": "url",
+            "type": "string"
+        },
+        {
+            "name": "url_shimmed",
+            "type": "string"
+        },
+        {
+            "name": "validation_errors",
+            "type": "object"
+        },
+        {
+            "name": "videos_metadata",
+            "type": "object"
+        },
+        {
+            "name": "visibility",
+            "type": "ProductCatalogDestinationItemGet_visibility"
+        }
+    ]
+}

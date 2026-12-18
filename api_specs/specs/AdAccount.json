@@ -1867,7 +1867,7 @@
         {
             "method": "POST",
             "endpoint": "agencies",
-            "return": "AdAccount",
+            "return": "Business",
             "params": [
                 {
                     "name": "business",

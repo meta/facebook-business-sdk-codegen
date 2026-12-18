@@ -1,11 +1,17 @@
 {
     "apis": [
         {
-            "name": "genDelete",
-            "method": "DELETE",
+            "name": "genGet",
+            "method": "GET",
             "endpoint": "",
-            "return": "AdCampaignDelete",
-            "params": []
+            "return": "AdCampaignGet",
+            "params": [
+                {
+                    "name": "fields",
+                    "required": false,
+                    "type": "string"
+                }
+            ]
         }
     ],
     "fields": []

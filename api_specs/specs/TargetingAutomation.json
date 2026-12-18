@@ -11,8 +11,7 @@
         },
         {
             "name": "individual_setting",
-            "type": "Object",
-            "java:preserve_numbers": true
+            "type": "Object"
         },
         {
             "name": "shared_audiences",

@@ -77,379 +77,6 @@
         ]
     },
     {
-        "name": "AdAccountGet_auth_flow_for_trust_tier_state",
-        "node": "AdAccountGet",
-        "field_or_param": "auth_flow_for_trust_tier_state",
-        "values": [
-            "EXPIRED",
-            "FAILED",
-            "IN_REVIEW",
-            "NOT_REQUIRED",
-            "NOT_STARTED",
-            "PENDING",
-            "PENDING_IN_REVIEW",
-            "REVOKED",
-            "VERIFIED"
-        ]
-    },
-    {
-        "name": "AdAccountGet_authorized_country_for_political_ads",
-        "node": "AdAccountGet",
-        "field_or_param": "authorized_country_for_political_ads",
-        "values": [
-            "AC",
-            "AD",
-            "AE",
-            "AF",
-            "AG",
-            "AI",
-            "AL",
-            "AM",
-            "AN",
-            "AO",
-            "AQ",
-            "AR",
-            "AS",
-            "AT",
-            "AU",
-            "AW",
-            "AX",
-            "AZ",
-            "BA",
-            "BB",
-            "BD",
-            "BE",
-            "BF",
-            "BG",
-            "BH",
-            "BI",
-            "BJ",
-            "BL",
-            "BM",
-            "BN",
-            "BO",
-            "BQ",
-            "BR",
-            "BS",
-            "BT",
-            "BV",
-            "BW",
-            "BY",
-            "BZ",
-            "CA",
-            "CC",
-            "CD",
-            "CF",
-            "CG",
-            "CH",
-            "CI",
-            "CK",
-            "CL",
-            "CM",
-            "CN",
-            "CO",
-            "CR",
-            "CU",
-            "CV",
-            "CW",
-            "CX",
-            "CY",
-            "CZ",
-            "DE",
-            "DJ",
-            "DK",
-            "DM",
-            "DO",
-            "DZ",
-            "EC",
-            "EE",
-            "EG",
-            "EH",
-            "ER",
-            "ES",
-            "ET",
-            "FI",
-            "FJ",
-            "FK",
-            "FM",
-            "FO",
-            "FR",
-            "GA",
-            "GB",
-            "GD",
-            "GE",
-            "GF",
-            "GG",
-            "GH",
-            "GI",
-            "GL",
-            "GM",
-            "GN",
-            "GP",
-            "GQ",
-            "GR",
-            "GS",
-            "GT",
-            "GU",
-            "GW",
-            "GY",
-            "HK",
-            "HM",
-            "HN",
-            "HR",
-            "HT",
-            "HU",
-            "ID",
-            "IE",
-            "IL",
-            "IM",
-            "IN",
-            "IO",
-            "IQ",
-            "IR",
-            "IS",
-            "IT",
-            "JE",
-            "JM",
-            "JO",
-            "JP",
-            "KE",
-            "KG",
-            "KH",
-            "KI",
-            "KM",
-            "KN",
-            "KP",
-            "KR",
-            "KW",
-            "KY",
-            "KZ",
-            "LA",
-            "LB",
-            "LC",
-            "LI",
-            "LK",
-            "LR",
-            "LS",
-            "LT",
-            "LU",
-            "LV",
-            "LY",
-            "MA",
-            "MC",
-            "MD",
-            "ME",
-            "MF",
-            "MG",
-            "MH",
-            "MK",
-            "ML",
-            "MM",
-            "MN",
-            "MO",
-            "MP",
-            "MQ",
-            "MR",
-            "MS",
-            "MT",
-            "MU",
-            "MV",
-            "MW",
-            "MX",
-            "MY",
-            "MZ",
-            "NA",
-            "NC",
-            "NE",
-            "NF",
-            "NG",
-            "NI",
-            "NL",
-            "NO",
-            "NP",
-            "NR",
-            "NU",
-            "NZ",
-            "OM",
-            "PA",
-            "PE",
-            "PF",
-            "PG",
-            "PH",
-            "PK",
-            "PL",
-            "PM",
-            "PN",
-            "PR",
-            "PS",
-            "PT",
-            "PW",
-            "PY",
-            "QA",
-            "RE",
-            "RO",
-            "RS",
-            "RU",
-            "RW",
-            "SA",
-            "SB",
-            "SC",
-            "SD",
-            "SE",
-            "SG",
-            "SH",
-            "SI",
-            "SJ",
-            "SK",
-            "SL",
-            "SM",
-            "SN",
-            "SO",
-            "SR",
-            "SS",
-            "ST",
-            "SV",
-            "SX",
-            "SY",
-            "SZ",
-            "TC",
-            "TD",
-            "TF",
-            "TG",
-            "TH",
-            "TJ",
-            "TK",
-            "TL",
-            "TM",
-            "TN",
-            "TO",
-            "TR",
-            "TT",
-            "TV",
-            "TW",
-            "TZ",
-            "UA",
-            "UG",
-            "UM",
-            "US",
-            "UY",
-            "UZ",
-            "VA",
-            "VC",
-            "VE",
-            "VG",
-            "VI",
-            "VN",
-            "VU",
-            "WF",
-            "WS",
-            "XK",
-            "YE",
-            "YT",
-            "ZA",
-            "ZM",
-            "ZW"
-        ]
-    },
-    {
-        "name": "AdAccountGet_brand_safety_excluded_topics",
-        "node": "AdAccountGet",
-        "field_or_param": "brand_safety_excluded_topics",
-        "values": [
-            "FB_INSTREAM_REELS_NON_PARTNER_PUBLISHERS",
-            "FB_REELS_NON_PARTNER_PUBLISHERS",
-            "GAMING",
-            "INSTREAM_LIVE",
-            "INSTREAM_NON_PARTNER_PUBLISHERS",
-            "NEWS",
-            "POLITICS",
-            "RELIGION_AND_SPIRITUALITY"
-        ]
-    },
-    {
-        "name": "AdAccountGet_business_restriction_reason",
-        "node": "AdAccountGet",
-        "field_or_param": "business_restriction_reason",
-        "values": [
-            "BANHAMMER",
-            "EMAIL_REQUIRED",
-            "NONE"
-        ]
-    },
-    {
-        "name": "AdAccountGet_business_verification_status",
-        "node": "AdAccountGet",
-        "field_or_param": "business_verification_status",
-        "values": [
-            "EXPIRED",
-            "FAILED",
-            "INELIGIBLE",
-            "NOT_VERIFIED",
-            "PENDING",
-            "PENDING_NEED_MORE_INFO",
-            "PENDING_SUBMISSION",
-            "REJECTED",
-            "REVOKED",
-            "VERIFIED"
-        ]
-    },
-    {
-        "name": "AdAccountGet_flex_single_objective",
-        "node": "AdAccountGet",
-        "field_or_param": "flex_single_objective",
-        "values": [
-            "APP_PROMOTION",
-            "GROUP_JOINS",
-            "INSTAGRAM_PERFORMANCE",
-            "LEADS",
-            "NONE",
-            "SALES",
-            "TRAFFIC"
-        ]
-    },
-    {
-        "name": "AdAccountGet_marketing_message_enablement_status",
-        "node": "AdAccountGet",
-        "field_or_param": "marketing_message_enablement_status",
-        "values": [
-            "MARKETING_MESSAGE_ELIGIBLE_OPTIMIZATION_DISABLED",
-            "MARKETING_MESSAGE_ELIGIBLE_OPTIMIZATION_ENABLED",
-            "MARKETING_MESSAGE_INELIGIBLE"
-        ]
-    },
-    {
-        "name": "AdAccountGet_modeled_reporting_type",
-        "node": "AdAccountGet",
-        "field_or_param": "modeled_reporting_type",
-        "values": [
-            "IOS14_ACCOUNT",
-            "NONE"
-        ]
-    },
-    {
-        "name": "AdAccountGet_segment",
-        "node": "AdAccountGet",
-        "field_or_param": "segment",
-        "values": [
-            "HAIR",
-            "HEAD",
-            "NULL",
-            "TAIL",
-            "TORSO"
-        ]
-    },
-    {
-        "name": "AdAccountGet_stored_balance_status",
-        "node": "AdAccountGet",
-        "field_or_param": "stored_balance_status",
-        "values": [
-            "NEW_USER",
-            "POSTPAY",
-            "PREPAY",
-            "STANDARD"
-        ]
-    },
-    {
         "name": "AdAccountLightAdsGet_date_preset_enum_param",
         "node": "AdAccountLightAdsGet",
         "field_or_param": "date_preset",
@@ -967,6 +594,72 @@
         "values": [
             "OFF",
             "ON_COMPLETE"
+        ]
+    },
+    {
+        "name": "AdCampaignGroupAdsetsGet_date_preset_enum_param",
+        "node": "AdCampaignGroupAdsetsGet",
+        "field_or_param": "date_preset",
+        "values": [
+            "DATA_MAXIMUM",
+            "LAST_12M",
+            "LAST_14D",
+            "LAST_14_DAYS",
+            "LAST_180D",
+            "LAST_180_DAYS",
+            "LAST_24M",
+            "LAST_28D",
+            "LAST_28_DAYS",
+            "LAST_2D",
+            "LAST_2_DAYS",
+            "LAST_30D",
+            "LAST_30_DAYS",
+            "LAST_3D",
+            "LAST_3_DAYS",
+            "LAST_3_MONTHS",
+            "LAST_40D",
+            "LAST_60D",
+            "LAST_7D",
+            "LAST_7_DAYS",
+            "LAST_8_DAYS",
+            "LAST_90D",
+            "LAST_90_DAYS",
+            "LAST_MONTH",
+            "LAST_ND_3_2",
+            "LAST_ND_4_3",
+            "LAST_ND_5_4",
+            "LAST_ND_6_5",
+            "LAST_ND_7_6",
+            "LAST_ND_8_7",
+            "LAST_NM_1_0",
+            "LAST_NM_2_0",
+            "LAST_NM_3_0",
+            "LAST_NM_3_2",
+            "LAST_NM_4_3",
+            "LAST_NM_5_4",
+            "LAST_NQ_2_0",
+            "LAST_NQ_2_1",
+            "LAST_NQ_3_0",
+            "LAST_NQ_3_1",
+            "LAST_QUARTER",
+            "LAST_WEEK",
+            "LAST_WEEK_MON_SUN",
+            "LAST_WEEK_SUN_SAT",
+            "LAST_YEAR",
+            "LIFETIME",
+            "MAXIMUM",
+            "NONE",
+            "THIS_MONTH",
+            "THIS_MONTH_NO_TODAY",
+            "THIS_QUARTER",
+            "THIS_WEEK",
+            "THIS_WEEK_MON_NO_TODAY",
+            "THIS_WEEK_MON_TODAY",
+            "THIS_WEEK_SUN_NO_TODAY",
+            "THIS_WEEK_SUN_TODAY",
+            "THIS_YEAR",
+            "TODAY",
+            "YESTERDAY"
         ]
     },
     {
@@ -4054,6 +3747,136 @@
         ]
     },
     {
+        "name": "ProductCatalogDestinationItemGet_capabilities",
+        "node": "ProductCatalogDestinationItemGet",
+        "field_or_param": "capabilities",
+        "values": [
+            "B2C_MARKETPLACE",
+            "C2C_MARKETPLACE",
+            "DA",
+            "DAILY_DEALS",
+            "DAILY_DEALS_LEGACY",
+            "IG_PRODUCT_TAGGING",
+            "MARKETPLACE",
+            "MARKETPLACE_ADS_DEPRECATED",
+            "MARKETPLACE_SHOPS",
+            "MINI_SHOPS",
+            "OFFLINE_CONVERSIONS",
+            "SHOPS",
+            "UNIVERSAL_CHECKOUT",
+            "WHATSAPP"
+        ]
+    },
+    {
+        "name": "ProductCatalogDestinationItemGet_capabilities_disabled_by_user",
+        "node": "ProductCatalogDestinationItemGet",
+        "field_or_param": "capabilities_disabled_by_user",
+        "values": [
+            "B2C_MARKETPLACE",
+            "BIZ_MSG_AI_AGENT",
+            "BUSINESS_INBOX_IN_MESSENGER",
+            "BUY_ON_FACEBOOK",
+            "C2C_MARKETPLACE",
+            "CPAS_PARENT_CATALOG",
+            "DA",
+            "DAILY_DEALS",
+            "DAILY_DEALS_LEGACY",
+            "EVENT",
+            "EVENT_DEPRECATED",
+            "GROUPS",
+            "IG_ONSITE_SHOPPING",
+            "IG_PRODUCT_TAGGING",
+            "LDP",
+            "MARKETPLACE",
+            "MARKETPLACE_ADS_DEPRECATED",
+            "MARKETPLACE_HOME_RENTALS",
+            "MARKETPLACE_HOME_SALES",
+            "MARKETPLACE_MOTORS",
+            "MARKETPLACE_SHOPS",
+            "MINI_SHOPS",
+            "NEIGHBORHOODS",
+            "OFFLINE_CONVERSIONS",
+            "ORGANIC_DISCOVERY",
+            "PROFILE",
+            "SERVICE",
+            "SHOPS",
+            "TEST_CAPABILITY",
+            "UNIVERSAL_CHECKOUT",
+            "US_MARKETPLACE",
+            "WHATSAPP",
+            "WHATSAPP_MARKETING_MESSAGE"
+        ]
+    },
+    {
+        "name": "ProductCatalogDestinationItemGet_capabilities_rendering_catalog_manager",
+        "node": "ProductCatalogDestinationItemGet",
+        "field_or_param": "capabilities_rendering_catalog_manager",
+        "values": [
+            "B2C_MARKETPLACE",
+            "C2C_MARKETPLACE",
+            "DA",
+            "DAILY_DEALS",
+            "DAILY_DEALS_LEGACY",
+            "IG_PRODUCT_TAGGING",
+            "MARKETPLACE",
+            "MARKETPLACE_ADS_DEPRECATED",
+            "MARKETPLACE_SHOPS",
+            "MINI_SHOPS",
+            "OFFLINE_CONVERSIONS",
+            "SHOPS",
+            "UNIVERSAL_CHECKOUT",
+            "WHATSAPP"
+        ]
+    },
+    {
+        "name": "ProductCatalogDestinationItemGet_display_format_enum_param",
+        "node": "ProductCatalogDestinationItemGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductCatalogDestinationItemGet_image_fetch_status",
+        "node": "ProductCatalogDestinationItemGet",
+        "field_or_param": "image_fetch_status",
+        "values": [
+            "DIRECT_UPLOAD",
+            "FETCHED",
+            "FETCH_FAILED",
+            "NO_STATUS",
+            "OUTDATED",
+            "PARTIAL_FETCH"
+        ]
+    },
+    {
+        "name": "ProductCatalogDestinationItemGet_visibility",
+        "node": "ProductCatalogDestinationItemGet",
+        "field_or_param": "visibility",
+        "values": [
+            "ACTIVE",
+            "ARCHIVED",
+            "HIDDEN",
+            "LEGACY_PUBLIC",
+            "PUBLISHED",
+            "STAGING",
+            "VISIBLE_ONLY_WITH_OVERRIDES",
+            "WHITELIST_ONLY"
+        ]
+    },
+    {
+        "name": "ProductCatalogDestinationsGet_display_format_enum_param",
+        "node": "ProductCatalogDestinationsGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
         "name": "ProductCatalogDiagnosticGroup_affected_entity",
         "node": "ProductCatalogDiagnosticGroup",
         "field_or_param": "affected_entity",
@@ -4098,6 +3921,146 @@
             "LOW_QUALITY_TITLE_AND_DESCRIPTION",
             "POLICY_VIOLATION",
             "SHOPS_VISIBILITY_ISSUES"
+        ]
+    },
+    {
+        "name": "ProductCatalogFlightItemGet_capabilities",
+        "node": "ProductCatalogFlightItemGet",
+        "field_or_param": "capabilities",
+        "values": [
+            "B2C_MARKETPLACE",
+            "C2C_MARKETPLACE",
+            "DA",
+            "DAILY_DEALS",
+            "DAILY_DEALS_LEGACY",
+            "IG_PRODUCT_TAGGING",
+            "MARKETPLACE",
+            "MARKETPLACE_ADS_DEPRECATED",
+            "MARKETPLACE_SHOPS",
+            "MINI_SHOPS",
+            "OFFLINE_CONVERSIONS",
+            "SHOPS",
+            "UNIVERSAL_CHECKOUT",
+            "WHATSAPP"
+        ]
+    },
+    {
+        "name": "ProductCatalogFlightItemGet_capabilities_disabled_by_user",
+        "node": "ProductCatalogFlightItemGet",
+        "field_or_param": "capabilities_disabled_by_user",
+        "values": [
+            "B2C_MARKETPLACE",
+            "BIZ_MSG_AI_AGENT",
+            "BUSINESS_INBOX_IN_MESSENGER",
+            "BUY_ON_FACEBOOK",
+            "C2C_MARKETPLACE",
+            "CPAS_PARENT_CATALOG",
+            "DA",
+            "DAILY_DEALS",
+            "DAILY_DEALS_LEGACY",
+            "EVENT",
+            "EVENT_DEPRECATED",
+            "GROUPS",
+            "IG_ONSITE_SHOPPING",
+            "IG_PRODUCT_TAGGING",
+            "LDP",
+            "MARKETPLACE",
+            "MARKETPLACE_ADS_DEPRECATED",
+            "MARKETPLACE_HOME_RENTALS",
+            "MARKETPLACE_HOME_SALES",
+            "MARKETPLACE_MOTORS",
+            "MARKETPLACE_SHOPS",
+            "MINI_SHOPS",
+            "NEIGHBORHOODS",
+            "OFFLINE_CONVERSIONS",
+            "ORGANIC_DISCOVERY",
+            "PROFILE",
+            "SERVICE",
+            "SHOPS",
+            "TEST_CAPABILITY",
+            "UNIVERSAL_CHECKOUT",
+            "US_MARKETPLACE",
+            "WHATSAPP",
+            "WHATSAPP_MARKETING_MESSAGE"
+        ]
+    },
+    {
+        "name": "ProductCatalogFlightItemGet_capabilities_rendering_catalog_manager",
+        "node": "ProductCatalogFlightItemGet",
+        "field_or_param": "capabilities_rendering_catalog_manager",
+        "values": [
+            "B2C_MARKETPLACE",
+            "C2C_MARKETPLACE",
+            "DA",
+            "DAILY_DEALS",
+            "DAILY_DEALS_LEGACY",
+            "IG_PRODUCT_TAGGING",
+            "MARKETPLACE",
+            "MARKETPLACE_ADS_DEPRECATED",
+            "MARKETPLACE_SHOPS",
+            "MINI_SHOPS",
+            "OFFLINE_CONVERSIONS",
+            "SHOPS",
+            "UNIVERSAL_CHECKOUT",
+            "WHATSAPP"
+        ]
+    },
+    {
+        "name": "ProductCatalogFlightItemGet_display_format_enum_param",
+        "node": "ProductCatalogFlightItemGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductCatalogFlightItemGet_image_fetch_status",
+        "node": "ProductCatalogFlightItemGet",
+        "field_or_param": "image_fetch_status",
+        "values": [
+            "DIRECT_UPLOAD",
+            "FETCHED",
+            "FETCH_FAILED",
+            "NO_STATUS",
+            "OUTDATED",
+            "PARTIAL_FETCH"
+        ]
+    },
+    {
+        "name": "ProductCatalogFlightItemGet_visibility",
+        "node": "ProductCatalogFlightItemGet",
+        "field_or_param": "visibility",
+        "values": [
+            "ACTIVE",
+            "ARCHIVED",
+            "HIDDEN",
+            "LEGACY_PUBLIC",
+            "PUBLISHED",
+            "STAGING",
+            "VISIBLE_ONLY_WITH_OVERRIDES",
+            "WHITELIST_ONLY"
+        ]
+    },
+    {
+        "name": "ProductCatalogFlightsGet_display_format_enum_param",
+        "node": "ProductCatalogFlightsGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductCatalogHomeListingsGet_display_format_enum_param",
+        "node": "ProductCatalogHomeListingsGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
         ]
     },
     {
@@ -4427,6 +4390,26 @@
         ]
     },
     {
+        "name": "ProductCatalogVehicleOffersGet_display_format_enum_param",
+        "node": "ProductCatalogVehicleOffersGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductCatalogVehiclesGet_display_format_enum_param",
+        "node": "ProductCatalogVehiclesGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
         "name": "ProductCatalogVersionItemsBatchPost_item_sub_type_enum_param",
         "node": "ProductCatalogVersionItemsBatchPost",
         "field_or_param": "item_sub_type",
@@ -4540,6 +4523,36 @@
     {
         "name": "ProductFeedArticlesAndPublicationsGet_display_format_enum_param",
         "node": "ProductFeedArticlesAndPublicationsGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductFeedDestinationsGet_display_format_enum_param",
+        "node": "ProductFeedDestinationsGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductFeedFlightsGet_display_format_enum_param",
+        "node": "ProductFeedFlightsGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductFeedHomeListingsGet_display_format_enum_param",
+        "node": "ProductFeedHomeListingsGet",
         "field_or_param": "display_format",
         "values": [
             "CAROUSEL_AD",
@@ -4890,6 +4903,26 @@
         ]
     },
     {
+        "name": "ProductFeedVehicleOffersGet_display_format_enum_param",
+        "node": "ProductFeedVehicleOffersGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductFeedVehiclesGet_display_format_enum_param",
+        "node": "ProductFeedVehiclesGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
         "name": "ProductFeed_delimiter",
         "node": "ProductFeed",
         "field_or_param": "delimiter",
@@ -5211,6 +5244,36 @@
         ]
     },
     {
+        "name": "ProductSetDestinationsGet_display_format_enum_param",
+        "node": "ProductSetDestinationsGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductSetFlightsGet_display_format_enum_param",
+        "node": "ProductSetFlightsGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductSetHomeListingsGet_display_format_enum_param",
+        "node": "ProductSetHomeListingsGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
         "name": "ProductSetHotelsGet_display_format_enum_param",
         "node": "ProductSetHotelsGet",
         "field_or_param": "display_format",
@@ -5446,6 +5509,26 @@
     {
         "name": "ProductSetProfessionalServicesGet_display_format_enum_param",
         "node": "ProductSetProfessionalServicesGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductSetVehicleOffersGet_display_format_enum_param",
+        "node": "ProductSetVehicleOffersGet",
+        "field_or_param": "display_format",
+        "values": [
+            "CAROUSEL_AD",
+            "SHOPS_PDP",
+            "SINGLE_AD"
+        ]
+    },
+    {
+        "name": "ProductSetVehiclesGet_display_format_enum_param",
+        "node": "ProductSetVehiclesGet",
         "field_or_param": "display_format",
         "values": [
             "CAROUSEL_AD",
@@ -5986,6 +6069,7 @@
         "node": "AdRule",
         "field_or_param": "ui_creation_source",
         "values": [
+            "ADS_MCP",
             "AM_ACCOUNT_OVERVIEW_RECOMMENDATIONS",
             "AM_ACTIVITY_HISTORY_TABLE",
             "AM_AD_OBJECT_NAME_CARD",
@@ -6083,13 +6167,19 @@
             "ACCOUNT_SPEND_LIMIT_DUPLICATION",
             "ACO_TOGGLE",
             "ADD_10_OR_MORE_CREATIVES_TO_CAMPAIGN",
+            "ADD_3_OR_MORE_CREATIVES_TO_CAMPAIGN",
+            "ADD_5_OR_MORE_CREATIVES_TO_CAMPAIGN",
             "ADD_FUNDS_TO_RUN_CAMPAIGN",
             "ADOPT_3P_MTA_CLICKS_VIEWS_MEASUREMENT",
+            "ADOPT_CATALOG_PRODUCT_VIDEO_35P_PVW_CVG",
             "ADOPT_CATALOG_TO_RUN_PRODUCT_CENTRIC_ADS",
             "ADOPT_CLICK_TO_FLOWS",
             "ADOPT_CREATIVE_AUDIENCE_PAIRING",
             "ADOPT_CREATIVE_MEDIA_SOURCING_BUNDLE",
+            "ADOPT_CTD_CONVERSATION_OPTIMIZATION",
+            "ADOPT_CTM_CONVERSATION_OPTIMIZATION",
             "ADOPT_CTX_RECOMMENDED_TEMPLATE_BUNDLE",
+            "ADOPT_CUSTOM_ATTRIBUTION",
             "ADOPT_DAYPARTING_CTX_DEEP_CONVERSATIONS",
             "ADOPT_GEN_AI_MVP_CHILD",
             "ADOPT_INBOX_QUESTIONS_IN_ADS_MANAGER_CTM",
@@ -6101,6 +6191,7 @@
             "ADOPT_RELATED_MEDIA_SUGGESTIONS",
             "ADOPT_SINGLE_MEDIA_AD_FORMAT_BUNDLE",
             "ADOPT_SMS_VERIFICATION_FOR_LEAD_QUALITY",
+            "ADOPT_TARGET_FREQUENCY_FOR_BRAND_ADS",
             "ADOPT_WEBSITE_TO_MESSENGER",
             "ADSET_BUDGET_SHARING",
             "ADS_REPORTING",
@@ -6196,7 +6287,9 @@
             "BLENDED_ADS_FOR_SHOPS_ADS_DUPLICATION",
             "BPBAA_WITH_CAPI_UPSELL",
             "BRAND_ADVERTISER_ADOPT_CORE_6_PLACEMENTS",
+            "BRAND_ADVERTISER_ADOPT_CORE_6_PLACEMENTS_WITHOUT_ACDP_LASER_V2",
             "BRAND_ADVERTISER_ADOPT_SHORT_FORM_VIDEO",
+            "BRAND_ADVERTISER_ADOPT_SHORT_FORM_VIDEO_WITHOUT_ACDP_LASER_V2",
             "BRAND_ADVERTISER_INCREASE_CA_OR_LAL_SPEND",
             "BRAND_ADVERTISER_VIDEO_FORMAT_ADS",
             "BROADGEO_AM_UPSELL_GUIDANCE",
@@ -6222,6 +6315,7 @@
             "CAPI_PERFORMANCE_MATCH_KEY",
             "CAPI_PERFORMANCE_MATCH_KEY_V2",
             "CAPI_PERFORMANCE_MATCH_KEY_V3",
+            "CAPI_PERFORMANCE_MATCH_KEY_V4",
             "CASH_REWARDS_OPT_IN",
             "CATALOG_DYNAMIC_MEDIA",
             "CATALOG_MATCH_RATE",
@@ -6241,6 +6335,7 @@
             "CONVERT_APP_WEB_FALLBACK_TO_A_DESTINATION",
             "CONVERT_CTX_REPLIES_TO_CTX_LEADS",
             "CONVERT_CTX_REPLIES_TO_CTX_PURCHASE",
+            "CONVERT_FREQ_CAP_TO_TARGET_FREQ",
             "CONVERT_IG_PROFILE_VISIT_TO_PTWA",
             "CONVERT_INSTANT_FORM_LO_TO_LEAD_GEN_PLUS",
             "CONVERT_ONSITE_LO_TO_ONSITE_QLO_CAPI_CRM",
@@ -6319,6 +6414,7 @@
             "EVC_WEB_DUPLICATION_UPGRADE",
             "EXPERIMENTATION_FRAMEWORK_TEST",
             "F2_CONVERSION_LOCATION",
+            "FLEXIBLE_BUDGET_SHARING_WITHOUT_ACDP_LASER_V2",
             "FRAGMENTATION",
             "FRAGMENTATION_RESOLUTION_UPDATE",
             "FRAGMENTATION_V2",
@@ -6487,6 +6583,7 @@
             "TAILORED_LEAD_AD_CAMPAIGN",
             "TAILORED_MESSAGES_CAMPAIGN",
             "TARGETING_CREATIVE_FRAGMENTATION",
+            "TEST_GENERAL_UGP_GUIDANCE",
             "TEST_SGP_MIGRATE_TO_UGP",
             "THIVIYA_SALES_GUIDANCE_E2E_TEST",
             "THREECO_WEB_PLUS_APP_APLUSD",
@@ -6532,7 +6629,10 @@
             "ZERO_CONVERSION",
             "ZERO_IMPRESSION",
             "ZERO_OUTCOME_BUDGET",
-            "ZIJI_SGP_UGP_TEST"
+            "ZIJI_SGP_UGP_TEST",
+            "ZIJI_TEST_NO_ACDP_LASER_1",
+            "ZIJI_TEST_NO_ACDP_LASER_2",
+            "ZIJI_TEST_NO_ACDP_LASER_3"
         ]
     },
     {
@@ -6805,7 +6905,10 @@
             "24",
             "25",
             "26",
-            "27"
+            "27",
+            "28",
+            "29",
+            "30"
         ]
     },
     {
@@ -6870,6 +6973,7 @@
             "ATLAS_VIDEO",
             "AUDIO_BROADCAST",
             "AUDIO_COMMENT",
+            "BRAND_PITCH_SUBMISSION",
             "BROADCAST",
             "CANVAS",
             "CMS_MEDIA_MANAGER",
@@ -7091,7 +7195,7 @@
     },
     {
         "name": "adaccountagencies_permitted_tasks_enum_param",
-        "node": "AdAccount",
+        "node": "Business",
         "field_or_param": "permitted_tasks",
         "values": [
             "AA_ANALYZE",
@@ -8019,6 +8123,7 @@
             "media_type",
             "mmm",
             "msa_seller_name",
+            "net_new_reach_period_start",
             "overlap_segment",
             "pa_creator_ig_handle",
             "place_page_id",
@@ -8393,13 +8498,19 @@
             "ACCOUNT_SPEND_LIMIT_DUPLICATION",
             "ACO_TOGGLE",
             "ADD_10_OR_MORE_CREATIVES_TO_CAMPAIGN",
+            "ADD_3_OR_MORE_CREATIVES_TO_CAMPAIGN",
+            "ADD_5_OR_MORE_CREATIVES_TO_CAMPAIGN",
             "ADD_FUNDS_TO_RUN_CAMPAIGN",
             "ADOPT_3P_MTA_CLICKS_VIEWS_MEASUREMENT",
+            "ADOPT_CATALOG_PRODUCT_VIDEO_35P_PVW_CVG",
             "ADOPT_CATALOG_TO_RUN_PRODUCT_CENTRIC_ADS",
             "ADOPT_CLICK_TO_FLOWS",
             "ADOPT_CREATIVE_AUDIENCE_PAIRING",
             "ADOPT_CREATIVE_MEDIA_SOURCING_BUNDLE",
+            "ADOPT_CTD_CONVERSATION_OPTIMIZATION",
+            "ADOPT_CTM_CONVERSATION_OPTIMIZATION",
             "ADOPT_CTX_RECOMMENDED_TEMPLATE_BUNDLE",
+            "ADOPT_CUSTOM_ATTRIBUTION",
             "ADOPT_DAYPARTING_CTX_DEEP_CONVERSATIONS",
             "ADOPT_GEN_AI_MVP_CHILD",
             "ADOPT_INBOX_QUESTIONS_IN_ADS_MANAGER_CTM",
@@ -8411,6 +8522,7 @@
             "ADOPT_RELATED_MEDIA_SUGGESTIONS",
             "ADOPT_SINGLE_MEDIA_AD_FORMAT_BUNDLE",
             "ADOPT_SMS_VERIFICATION_FOR_LEAD_QUALITY",
+            "ADOPT_TARGET_FREQUENCY_FOR_BRAND_ADS",
             "ADOPT_WEBSITE_TO_MESSENGER",
             "ADSET_BUDGET_SHARING",
             "ADS_REPORTING",
@@ -8506,7 +8618,9 @@
             "BLENDED_ADS_FOR_SHOPS_ADS_DUPLICATION",
             "BPBAA_WITH_CAPI_UPSELL",
             "BRAND_ADVERTISER_ADOPT_CORE_6_PLACEMENTS",
+            "BRAND_ADVERTISER_ADOPT_CORE_6_PLACEMENTS_WITHOUT_ACDP_LASER_V2",
             "BRAND_ADVERTISER_ADOPT_SHORT_FORM_VIDEO",
+            "BRAND_ADVERTISER_ADOPT_SHORT_FORM_VIDEO_WITHOUT_ACDP_LASER_V2",
             "BRAND_ADVERTISER_INCREASE_CA_OR_LAL_SPEND",
             "BRAND_ADVERTISER_VIDEO_FORMAT_ADS",
             "BROADGEO_AM_UPSELL_GUIDANCE",
@@ -8532,6 +8646,7 @@
             "CAPI_PERFORMANCE_MATCH_KEY",
             "CAPI_PERFORMANCE_MATCH_KEY_V2",
             "CAPI_PERFORMANCE_MATCH_KEY_V3",
+            "CAPI_PERFORMANCE_MATCH_KEY_V4",
             "CASH_REWARDS_OPT_IN",
             "CATALOG_DYNAMIC_MEDIA",
             "CATALOG_MATCH_RATE",
@@ -8551,6 +8666,7 @@
             "CONVERT_APP_WEB_FALLBACK_TO_A_DESTINATION",
             "CONVERT_CTX_REPLIES_TO_CTX_LEADS",
             "CONVERT_CTX_REPLIES_TO_CTX_PURCHASE",
+            "CONVERT_FREQ_CAP_TO_TARGET_FREQ",
             "CONVERT_IG_PROFILE_VISIT_TO_PTWA",
             "CONVERT_INSTANT_FORM_LO_TO_LEAD_GEN_PLUS",
             "CONVERT_ONSITE_LO_TO_ONSITE_QLO_CAPI_CRM",
@@ -8629,6 +8745,7 @@
             "EVC_WEB_DUPLICATION_UPGRADE",
             "EXPERIMENTATION_FRAMEWORK_TEST",
             "F2_CONVERSION_LOCATION",
+            "FLEXIBLE_BUDGET_SHARING_WITHOUT_ACDP_LASER_V2",
             "FRAGMENTATION",
             "FRAGMENTATION_RESOLUTION_UPDATE",
             "FRAGMENTATION_V2",
@@ -8797,6 +8914,7 @@
             "TAILORED_LEAD_AD_CAMPAIGN",
             "TAILORED_MESSAGES_CAMPAIGN",
             "TARGETING_CREATIVE_FRAGMENTATION",
+            "TEST_GENERAL_UGP_GUIDANCE",
             "TEST_SGP_MIGRATE_TO_UGP",
             "THIVIYA_SALES_GUIDANCE_E2E_TEST",
             "THREECO_WEB_PLUS_APP_APLUSD",
@@ -8842,7 +8960,10 @@
             "ZERO_CONVERSION",
             "ZERO_IMPRESSION",
             "ZERO_OUTCOME_BUDGET",
-            "ZIJI_SGP_UGP_TEST"
+            "ZIJI_SGP_UGP_TEST",
+            "ZIJI_TEST_NO_ACDP_LASER_1",
+            "ZIJI_TEST_NO_ACDP_LASER_2",
+            "ZIJI_TEST_NO_ACDP_LASER_3"
         ]
     },
     {
@@ -10733,7 +10854,10 @@
             "24",
             "25",
             "26",
-            "27"
+            "27",
+            "28",
+            "29",
+            "30"
         ]
     },
     {
@@ -11599,6 +11723,7 @@
             "media_type",
             "mmm",
             "msa_seller_name",
+            "net_new_reach_period_start",
             "overlap_segment",
             "pa_creator_ig_handle",
             "place_page_id",
@@ -11834,6 +11959,7 @@
             "media_type",
             "mmm",
             "msa_seller_name",
+            "net_new_reach_period_start",
             "overlap_segment",
             "pa_creator_ig_handle",
             "place_page_id",
@@ -12340,6 +12466,7 @@
             "media_type",
             "mmm",
             "msa_seller_name",
+            "net_new_reach_period_start",
             "overlap_segment",
             "pa_creator_ig_handle",
             "place_page_id",
@@ -12794,6 +12921,14 @@
             "pixel_fire",
             "url",
             "url_by_rule"
+        ]
+    },
+    {
+        "name": "adstudy_execution_options",
+        "node": "AdStudy",
+        "field_or_param": "execution_options",
+        "values": [
+            "validate_only"
         ]
     },
     {
@@ -13293,6 +13428,14 @@
             "ACCOUNT",
             "BUSINESS",
             "BUSINESS_ASSET_GROUP"
+        ]
+    },
+    {
+        "name": "businessad_studies_execution_options_enum_param",
+        "node": "AdStudy",
+        "field_or_param": "execution_options",
+        "values": [
+            "validate_only"
         ]
     },
     {
@@ -15955,6 +16098,7 @@
             "ATLAS_VIDEO",
             "AUDIO_BROADCAST",
             "AUDIO_COMMENT",
+            "BRAND_PITCH_SUBMISSION",
             "BROADCAST",
             "CANVAS",
             "CMS_MEDIA_MANAGER",
@@ -16275,30 +16419,6 @@
         "values": [
             "ENABLED",
             "EXTERNALLY_DISABLED"
-        ]
-    },
-    {
-        "name": "commercemerchantsettingscommerce_orders_filters_enum_param",
-        "node": "CommerceOrder",
-        "field_or_param": "filters",
-        "values": [
-            "HAS_CANCELLATIONS",
-            "HAS_FULFILLMENTS",
-            "HAS_REFUNDS",
-            "NO_CANCELLATIONS",
-            "NO_REFUNDS",
-            "NO_SHIPMENTS"
-        ]
-    },
-    {
-        "name": "commercemerchantsettingscommerce_orders_state_enum_param",
-        "node": "CommerceOrder",
-        "field_or_param": "state",
-        "values": [
-            "COMPLETED",
-            "CREATED",
-            "FB_PROCESSING",
-            "IN_PROGRESS"
         ]
     },
     {
@@ -16769,6 +16889,7 @@
             "ATLAS_VIDEO",
             "AUDIO_BROADCAST",
             "AUDIO_COMMENT",
+            "BRAND_PITCH_SUBMISSION",
             "BROADCAST",
             "CANVAS",
             "CMS_MEDIA_MANAGER",
@@ -17080,7 +17201,6 @@
         "node": "IGGraphUser",
         "field_or_param": "subscribed_fields",
         "values": [
-            "agent_messages",
             "comment_poll_response",
             "comments",
             "creator_marketplace_invited_creator_onboarding",
@@ -17578,6 +17698,8 @@
         "node": "InsightsResult",
         "field_or_param": "metric",
         "values": [
+            "combined_follows",
+            "combined_views",
             "comments",
             "crossposted_views",
             "facebook_views",
@@ -18126,30 +18248,6 @@
             "NONE",
             "SHOP_ON_FACEBOOK",
             "WEBSITE"
-        ]
-    },
-    {
-        "name": "pagecommerce_orders_filters_enum_param",
-        "node": "CommerceOrder",
-        "field_or_param": "filters",
-        "values": [
-            "HAS_CANCELLATIONS",
-            "HAS_FULFILLMENTS",
-            "HAS_REFUNDS",
-            "NO_CANCELLATIONS",
-            "NO_REFUNDS",
-            "NO_SHIPMENTS"
-        ]
-    },
-    {
-        "name": "pagecommerce_orders_state_enum_param",
-        "node": "CommerceOrder",
-        "field_or_param": "state",
-        "values": [
-            "COMPLETED",
-            "CREATED",
-            "FB_PROCESSING",
-            "IN_PROGRESS"
         ]
     },
     {
@@ -19199,8 +19297,6 @@
         "field_or_param": "subscribed_fields",
         "values": [
             "affiliation",
-            "agent_messages",
-            "agent_questions",
             "attire",
             "awards",
             "bio",
@@ -19402,6 +19498,7 @@
             "ATLAS_VIDEO",
             "AUDIO_BROADCAST",
             "AUDIO_COMMENT",
+            "BRAND_PITCH_SUBMISSION",
             "BROADCAST",
             "CANVAS",
             "CMS_MEDIA_MANAGER",
@@ -20359,6 +20456,7 @@
         "field_or_param": "use_case",
         "values": [
             "CREATOR_ASSET",
+            "OPEN_CATALOG_OFFERS",
             "OPEN_CATALOG_UCP"
         ]
     },
@@ -22634,6 +22732,8 @@
         "node": "InstagramInsightsResult",
         "field_or_param": "metric",
         "values": [
+            "combined_follows",
+            "combined_views",
             "comments",
             "crossposted_views",
             "facebook_views",
@@ -23307,11 +23407,13 @@
         "field_or_param": "metric",
         "values": [
             "accounts_engaged",
+            "active_follower_count",
             "comments",
             "content_views",
             "engaged_audience_demographics",
             "follower_count",
             "follower_demographics",
+            "follower_demographics_percentage",
             "follows_and_unfollows",
             "likes",
             "online_followers",
@@ -23332,6 +23434,8 @@
             "threads_reposts",
             "threads_views",
             "total_interactions",
+            "total_views",
+            "viewers",
             "views",
             "website_clicks"
         ]
@@ -23545,6 +23649,14 @@
         "values": [
             "STATUS_OFF",
             "STATUS_ON"
+        ]
+    },
+    {
+        "name": "userad_studies_execution_options_enum_param",
+        "node": "AdStudy",
+        "field_or_param": "execution_options",
+        "values": [
+            "validate_only"
         ]
     },
     {
@@ -24420,11 +24532,13 @@
         "field_or_param": "metric",
         "values": [
             "accounts_engaged",
+            "active_follower_count",
             "comments",
             "content_views",
             "engaged_audience_demographics",
             "follower_count",
             "follower_demographics",
+            "follower_demographics_percentage",
             "follows_and_unfollows",
             "likes",
             "online_followers",
@@ -24445,6 +24559,8 @@
             "threads_reposts",
             "threads_views",
             "total_interactions",
+            "total_views",
+            "viewers",
             "views",
             "website_clicks"
         ]
@@ -24657,6 +24773,7 @@
             "ATLAS_VIDEO",
             "AUDIO_BROADCAST",
             "AUDIO_COMMENT",
+            "BRAND_PITCH_SUBMISSION",
             "BROADCAST",
             "CANVAS",
             "CMS_MEDIA_MANAGER",
@@ -25221,73 +25338,6 @@
             "AVERAGE_DURATION",
             "COST",
             "COUNT",
-            "UNKNOWN"
-        ]
-    },
-    {
-        "name": "whatsappbusinessaccountconversation_analytics_conversation_categories_enum_param",
-        "node": "WABAConversationAnalytics",
-        "field_or_param": "conversation_categories",
-        "values": [
-            "AUTHENTICATION",
-            "AUTHENTICATION_INTERNATIONAL",
-            "MARKETING",
-            "MARKETING_LITE",
-            "SERVICE",
-            "UTILITY"
-        ]
-    },
-    {
-        "name": "whatsappbusinessaccountconversation_analytics_conversation_directions_enum_param",
-        "node": "WABAConversationAnalytics",
-        "field_or_param": "conversation_directions",
-        "values": [
-            "BUSINESS_INITIATED",
-            "UNKNOWN",
-            "USER_INITIATED"
-        ]
-    },
-    {
-        "name": "whatsappbusinessaccountconversation_analytics_conversation_types_enum_param",
-        "node": "WABAConversationAnalytics",
-        "field_or_param": "conversation_types",
-        "values": [
-            "FREE_ENTRY_POINT",
-            "FREE_TIER",
-            "REGULAR",
-            "UNKNOWN"
-        ]
-    },
-    {
-        "name": "whatsappbusinessaccountconversation_analytics_dimensions_enum_param",
-        "node": "WABAConversationAnalytics",
-        "field_or_param": "dimensions",
-        "values": [
-            "CONVERSATION_CATEGORY",
-            "CONVERSATION_DIRECTION",
-            "CONVERSATION_TYPE",
-            "COUNTRY",
-            "PHONE",
-            "UNKNOWN"
-        ]
-    },
-    {
-        "name": "whatsappbusinessaccountconversation_analytics_granularity_enum_param",
-        "node": "WABAConversationAnalytics",
-        "field_or_param": "granularity",
-        "values": [
-            "DAILY",
-            "HALF_HOUR",
-            "MONTHLY"
-        ]
-    },
-    {
-        "name": "whatsappbusinessaccountconversation_analytics_metric_types_enum_param",
-        "node": "WABAConversationAnalytics",
-        "field_or_param": "metric_types",
-        "values": [
-            "CONVERSATION",
-            "COST",
             "UNKNOWN"
         ]
     },

@@ -137,6 +137,11 @@
                     "type": "int"
                 },
                 {
+                    "name": "execution_options",
+                    "required": false,
+                    "type": "list<businessad_studies_execution_options_enum_param>"
+                },
+                {
                     "name": "name",
                     "required": true,
                     "type": "string"
@@ -757,7 +762,7 @@
                 {
                     "name": "source",
                     "required": false,
-                    "type": "businesscollaborative_ads_collaboration_requests_source_enum_param"
+                    "type": "list<businesscollaborative_ads_collaboration_requests_source_enum_param>"
                 },
                 {
                     "name": "status",

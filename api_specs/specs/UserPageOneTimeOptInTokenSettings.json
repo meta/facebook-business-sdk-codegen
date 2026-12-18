@@ -17,6 +17,10 @@
             "type": "list<string>"
         },
         {
+            "name": "is_previously_messaged",
+            "type": "bool"
+        },
+        {
             "name": "next_eligible_time",
             "type": "int"
         },

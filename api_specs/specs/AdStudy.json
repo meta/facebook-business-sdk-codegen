@@ -120,6 +120,11 @@
                     "type": "int"
                 },
                 {
+                    "name": "execution_options",
+                    "required": false,
+                    "type": "list<adstudy_execution_options>"
+                },
+                {
                     "name": "name",
                     "required": false,
                     "type": "string"

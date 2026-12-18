@@ -7,7 +7,7 @@
             "params": [
                 {
                     "name": "adaccounts",
-                    "required": false,
+                    "required": true,
                     "type": "list<string>"
                 }
             ]

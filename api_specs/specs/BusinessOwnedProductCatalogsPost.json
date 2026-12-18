@@ -161,6 +161,10 @@
             "type": "int"
         },
         {
+            "name": "flights",
+            "type": "object"
+        },
+        {
             "name": "has_external_event_source_associated_skip_privacy",
             "type": "bool"
         },
@@ -191,6 +195,10 @@
         {
             "name": "id",
             "type": "int"
+        },
+        {
+            "name": "internal_catalog_segment_use_cases",
+            "type": "list<string>"
         },
         {
             "name": "is_catalog_segment",
@@ -274,6 +282,10 @@
         },
         {
             "name": "user_tasks",
+            "type": "object"
+        },
+        {
+            "name": "vehicle_offers",
             "type": "object"
         },
         {

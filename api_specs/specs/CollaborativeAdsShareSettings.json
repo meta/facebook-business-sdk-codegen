@@ -9,6 +9,10 @@
     ],
     "fields": [
         {
+            "name": "additional_utm_params",
+            "type": "list<map<string, string>>"
+        },
+        {
             "name": "agency_business",
             "type": "Business"
         },

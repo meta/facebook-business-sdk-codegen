@@ -21,6 +21,10 @@
             "type": "list<object>"
         },
         {
+            "name": "app_experience_spec",
+            "type": "object"
+        },
+        {
             "name": "applink_treatment",
             "type": "AdCreativeGet_applink_treatment"
         },
@@ -145,6 +149,10 @@
             "type": "string"
         },
         {
+            "name": "instagram_actor_id",
+            "type": "int"
+        },
+        {
             "name": "instagram_branded_content",
             "type": "object"
         },
@@ -241,6 +249,10 @@
             "type": "object"
         },
         {
+            "name": "product_data",
+            "type": "list<object>"
+        },
+        {
             "name": "product_set_id",
             "type": "int"
         },
@@ -290,7 +302,7 @@
         },
         {
             "name": "thumbnail_id",
-            "type": "int"
+            "type": "string"
         },
         {
             "name": "thumbnail_url",

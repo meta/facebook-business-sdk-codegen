@@ -97,6 +97,11 @@
                     "type": "string"
                 },
                 {
+                    "name": "anon_id_early_read",
+                    "required": false,
+                    "type": "bool"
+                },
+                {
                     "name": "app_user_id",
                     "required": false,
                     "type": "string"

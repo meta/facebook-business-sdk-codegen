@@ -3,7 +3,7 @@
         {
             "method": "POST",
             "endpoint": "likes",
-            "return": "Status",
+            "return": "Object",
             "params": [
                 {
                     "name": "attribution_id_v2",

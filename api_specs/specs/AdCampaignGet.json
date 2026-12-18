@@ -1,0 +1,416 @@
+{
+    "fields": [
+        {
+            "name": "account_id",
+            "type": "int"
+        },
+        {
+            "name": "activities",
+            "type": "object"
+        },
+        {
+            "name": "ad_set_goal",
+            "type": "object"
+        },
+        {
+            "name": "adlabels",
+            "type": "list<object>"
+        },
+        {
+            "name": "adset_schedule",
+            "type": "list<object>"
+        },
+        {
+            "name": "anchor_event_attribution_window_days",
+            "type": "int"
+        },
+        {
+            "name": "asset_feed_id",
+            "type": "int"
+        },
+        {
+            "name": "attribution_count_type",
+            "type": "string"
+        },
+        {
+            "name": "attribution_spec",
+            "type": "list<object>"
+        },
+        {
+            "name": "automatic_manual_state",
+            "type": "string"
+        },
+        {
+            "name": "bid_adjustments",
+            "type": "object"
+        },
+        {
+            "name": "bid_amount",
+            "type": "int"
+        },
+        {
+            "name": "bid_constraints",
+            "type": "object"
+        },
+        {
+            "name": "bid_info",
+            "type": "map<int, int>"
+        },
+        {
+            "name": "bid_schedules",
+            "type": "list<object>"
+        },
+        {
+            "name": "bid_strategy",
+            "type": "string"
+        },
+        {
+            "name": "billing_event",
+            "type": "string"
+        },
+        {
+            "name": "brand_safety_config",
+            "type": "object"
+        },
+        {
+            "name": "budget_remaining",
+            "type": "string"
+        },
+        {
+            "name": "campaign",
+            "type": "object"
+        },
+        {
+            "name": "campaign_actions",
+            "type": "object"
+        },
+        {
+            "name": "campaign_active_time",
+            "type": "string"
+        },
+        {
+            "name": "campaign_attribution",
+            "type": "string"
+        },
+        {
+            "name": "campaign_goal",
+            "type": "object"
+        },
+        {
+            "name": "campaign_id",
+            "type": "int"
+        },
+        {
+            "name": "configured_status",
+            "type": "string"
+        },
+        {
+            "name": "contextual_bundling_spec",
+            "type": "object"
+        },
+        {
+            "name": "conversion_pixel_id",
+            "type": "int"
+        },
+        {
+            "name": "created_time",
+            "type": "mixed"
+        },
+        {
+            "name": "creative_sequence",
+            "type": "list<string>"
+        },
+        {
+            "name": "creative_sequence_repetition_pattern",
+            "type": "string"
+        },
+        {
+            "name": "daily_budget",
+            "type": "string"
+        },
+        {
+            "name": "daily_min_spend_target",
+            "type": "string"
+        },
+        {
+            "name": "daily_spend_cap",
+            "type": "string"
+        },
+        {
+            "name": "delivery_estimate",
+            "type": "object"
+        },
+        {
+            "name": "destination_type",
+            "type": "string"
+        },
+        {
+            "name": "dsa_beneficiary",
+            "type": "string"
+        },
+        {
+            "name": "dsa_payor",
+            "type": "string"
+        },
+        {
+            "name": "effective_status",
+            "type": "string"
+        },
+        {
+            "name": "end_time",
+            "type": "mixed"
+        },
+        {
+            "name": "existing_customer_budget_percentage",
+            "type": "int"
+        },
+        {
+            "name": "frequency_control_specs",
+            "type": "list<object>"
+        },
+        {
+            "name": "has_active_aco_autoflow_ad",
+            "type": "bool"
+        },
+        {
+            "name": "has_active_da_aco_ad",
+            "type": "bool"
+        },
+        {
+            "name": "has_bid_schedules_enabled",
+            "type": "bool"
+        },
+        {
+            "name": "id",
+            "type": "int"
+        },
+        {
+            "name": "instagram_user_id",
+            "type": "int"
+        },
+        {
+            "name": "is_autobid",
+            "type": "bool"
+        },
+        {
+            "name": "is_average_price_pacing",
+            "type": "bool"
+        },
+        {
+            "name": "is_ba_skip_delayed_eligible",
+            "type": "bool"
+        },
+        {
+            "name": "is_budget_schedule_enabled",
+            "type": "bool"
+        },
+        {
+            "name": "is_dc_follow_optimized",
+            "type": "bool"
+        },
+        {
+            "name": "is_dynamic_creative",
+            "type": "bool"
+        },
+        {
+            "name": "is_dynamic_creative_format_automation",
+            "type": "bool"
+        },
+        {
+            "name": "is_dynamic_creative_optimization",
+            "type": "bool"
+        },
+        {
+            "name": "is_incremental_attribution_enabled",
+            "type": "bool"
+        },
+        {
+            "name": "is_organic_ad_joint_optimized",
+            "type": "bool"
+        },
+        {
+            "name": "is_sequenced_conversion_creation",
+            "type": "bool"
+        },
+        {
+            "name": "issues_info",
+            "type": "list<object>"
+        },
+        {
+            "name": "learning_stage_info",
+            "type": "object"
+        },
+        {
+            "name": "lifetime_budget",
+            "type": "string"
+        },
+        {
+            "name": "lifetime_imps",
+            "type": "int"
+        },
+        {
+            "name": "lifetime_min_spend_target",
+            "type": "string"
+        },
+        {
+            "name": "lifetime_spend_cap",
+            "type": "string"
+        },
+        {
+            "name": "lifetime_target_spend",
+            "type": "object"
+        },
+        {
+            "name": "live_video_ad_campaign_config",
+            "type": "object"
+        },
+        {
+            "name": "max_budget_spend_percentage",
+            "type": "string"
+        },
+        {
+            "name": "min_budget_spend_percentage",
+            "type": "string"
+        },
+        {
+            "name": "minimum_budget_required",
+            "type": "int"
+        },
+        {
+            "name": "multi_event_conversion_attribution_window_seconds",
+            "type": "int"
+        },
+        {
+            "name": "multi_optimization_goal_weight",
+            "type": "string"
+        },
+        {
+            "name": "name",
+            "type": "string"
+        },
+        {
+            "name": "neko_has_mixed_promoted_objects",
+            "type": "bool"
+        },
+        {
+            "name": "neko_promoted_object_id",
+            "type": "int"
+        },
+        {
+            "name": "neko_promoted_object_url",
+            "type": "string"
+        },
+        {
+            "name": "optimization_goal",
+            "type": "string"
+        },
+        {
+            "name": "optimization_path",
+            "type": "list<object>"
+        },
+        {
+            "name": "optimization_sub_event",
+            "type": "string"
+        },
+        {
+            "name": "pacing_type",
+            "type": "list<string>"
+        },
+        {
+            "name": "placement_soft_opt_out",
+            "type": "object"
+        },
+        {
+            "name": "product_delivery_preference",
+            "type": "object"
+        },
+        {
+            "name": "promoted_object",
+            "type": "object"
+        },
+        {
+            "name": "recommendations",
+            "type": "list<object>"
+        },
+        {
+            "name": "recurring_budget_semantics",
+            "type": "bool"
+        },
+        {
+            "name": "regional_regulated_categories",
+            "type": "list<string>"
+        },
+        {
+            "name": "regional_regulation_identities",
+            "type": "object"
+        },
+        {
+            "name": "review_feedback",
+            "type": "string"
+        },
+        {
+            "name": "rf_prediction_id",
+            "type": "string"
+        },
+        {
+            "name": "source_adset_id",
+            "type": "string"
+        },
+        {
+            "name": "special_ad_categories",
+            "type": "list<string>"
+        },
+        {
+            "name": "start_time",
+            "type": "mixed"
+        },
+        {
+            "name": "status",
+            "type": "string"
+        },
+        {
+            "name": "targeting",
+            "type": "object"
+        },
+        {
+            "name": "targeting_optimization_types",
+            "type": "list<object>"
+        },
+        {
+            "name": "targetingsentencelines",
+            "type": "object"
+        },
+        {
+            "name": "time_based_ad_rotation_id_blocks",
+            "type": "list<list<int>>"
+        },
+        {
+            "name": "time_based_ad_rotation_intervals",
+            "type": "list<int>"
+        },
+        {
+            "name": "top_observations",
+            "type": "list<string>"
+        },
+        {
+            "name": "updated_time",
+            "type": "mixed"
+        },
+        {
+            "name": "use_new_app_click",
+            "type": "bool"
+        },
+        {
+            "name": "use_upstream_event",
+            "type": "bool"
+        },
+        {
+            "name": "value_rule_set_id",
+            "type": "int"
+        },
+        {
+            "name": "value_rules_applied",
+            "type": "bool"
+        }
+    ]
+}

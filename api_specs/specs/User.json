@@ -9,7 +9,7 @@
         {
             "method": "POST",
             "endpoint": "access_tokens",
-            "return": "User",
+            "return": "Object",
             "params": [
                 {
                     "name": "business_app",
@@ -187,6 +187,11 @@
                     "name": "end_time",
                     "required": false,
                     "type": "int"
+                },
+                {
+                    "name": "execution_options",
+                    "required": false,
+                    "type": "list<userad_studies_execution_options_enum_param>"
                 },
                 {
                     "name": "name",

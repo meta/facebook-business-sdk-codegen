@@ -42,6 +42,10 @@
             "type": "list<string>"
         },
         {
+            "name": "dataset_split_specs",
+            "type": "list<map<string, string>>"
+        },
+        {
             "name": "event_id",
             "type": "string"
         },

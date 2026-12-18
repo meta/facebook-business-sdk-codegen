@@ -61,6 +61,10 @@
             "type": "string"
         },
         {
+            "name": "catalog_item_overrides",
+            "type": "object"
+        },
+        {
             "name": "channels_to_integrity_status",
             "type": "object"
         },
@@ -279,6 +283,10 @@
         {
             "name": "offer_type",
             "type": "ProductCatalogAutomotiveItemGet_offer_type"
+        },
+        {
+            "name": "override_details",
+            "type": "object"
         },
         {
             "name": "previous_currency",

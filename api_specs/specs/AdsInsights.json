@@ -191,11 +191,11 @@
         },
         {
             "name": "configurable_creative_format_performance_conversions",
-            "type": "string"
+            "type": "list<AdsActionStats>"
         },
         {
             "name": "configurable_creative_format_performance_converters",
-            "type": "string"
+            "type": "list<AdsActionStats>"
         },
         {
             "name": "configurable_creative_format_performance_impressions",
@@ -203,6 +203,18 @@
         },
         {
             "name": "configurable_creative_format_performance_spend",
+            "type": "string"
+        },
+        {
+            "name": "configurable_net_new_reach",
+            "type": "string"
+        },
+        {
+            "name": "configurable_net_new_reach_fraction",
+            "type": "string"
+        },
+        {
+            "name": "configurable_net_new_reach_returning",
             "type": "string"
         },
         {

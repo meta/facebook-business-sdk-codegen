@@ -151,7 +151,7 @@
         {
             "method": "POST",
             "endpoint": "business_messaging_feature_status",
-            "return": "IGUser",
+            "return": "Object",
             "params": [
                 {
                     "name": "features",
